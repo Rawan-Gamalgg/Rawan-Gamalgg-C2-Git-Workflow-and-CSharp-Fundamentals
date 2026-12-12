@@ -64,6 +64,22 @@ if (isValid)
     
     decimal originalCommission = netSales * (commissionRate / 100);
 
+    decimal returnedRate = (returnedSales / grossSales) * 100;
+    decimal finalCommission = 0m;
+    /*If return rate is more than 10%, the commission is reduced
+by 50%: deduction = original commission  50%. Final
+commission = original − deduction. Exactly 10%  no
+deduction.)*/
+    if (returnedRate > 10)
+    {
+        decimal deduction = originalCommission * 0.5m;
+        finalCommission = originalCommission - deduction;
+    }
+    else if(returnedRate == 10)
+    {
+        finalCommission = originalCommission;
+    }
+    
 
     // ========== REPORT ==========
     Console.WriteLine("Employee Name : " + employeeName);
