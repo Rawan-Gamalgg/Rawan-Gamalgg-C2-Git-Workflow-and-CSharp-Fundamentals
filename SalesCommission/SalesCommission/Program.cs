@@ -1,4 +1,6 @@
 ﻿// ========== EMPLOYEE DATA ==========
+using System.Runtime.Intrinsics.X86;
+
 string employeeName = "Mona Adel";
 decimal basicSalary = 8000m;
 decimal grossSales = 210000m;
@@ -13,10 +15,14 @@ if (isValid)
 {
     // ========== CALCULATIONS ==========
     decimal netSales = grossSales - returnedSales;
+    //Achievement %  net sales ÷ monthly target  100. Always
+    //use net sales, never gross.
+    decimal achievementPercentage = (netSales / monthlyTarget) * 100;
 
     // ========== REPORT ==========
     Console.WriteLine("Employee Name : " + employeeName);
     Console.WriteLine("Net Sales     : " + netSales);
+    Console.WriteLine("Achievement   : " + achievementPercentage);
 }
 else
 {
