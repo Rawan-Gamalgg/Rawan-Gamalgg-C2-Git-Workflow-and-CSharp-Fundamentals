@@ -82,11 +82,9 @@ deduction.)*/
     
 
     // ========== REPORT ==========
+    Console.WriteLine("Sales Report");
     Console.WriteLine("Employee Name : " + employeeName);
-    Console.WriteLine("Net Sales     : " + netSales);
-    Console.WriteLine("Achievement   : " + achievementPercentage);
-    Console.WriteLine("Commission Rate   : " + commissionRate);
-    Console.WriteLine("Original Commission : " + originalCommission);
+    Console.WriteLine("Basic Salary  : " + basicSalary);
 }
 else
 {
