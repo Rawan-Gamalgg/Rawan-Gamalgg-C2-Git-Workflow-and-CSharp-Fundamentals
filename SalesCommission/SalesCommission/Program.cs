@@ -29,7 +29,11 @@ if(returnedSales > grossSales)
     isValid = false;
     errorMessage += "Error: Returned products value cannot exceed gross sales.\n";
 }
-
+if(monthlyTarget <= 0)
+{
+    isValid = false;
+    errorMessage += "Error: Monthly target must be greater than zero.\n";
+}
 if (isValid)
 {
     // ========== CALCULATIONS ==========
@@ -41,4 +45,5 @@ if (isValid)
 }
 else
 {
+    Console.WriteLine(errorMessage);
 }
