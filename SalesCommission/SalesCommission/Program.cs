@@ -85,6 +85,11 @@ deduction.)*/
     Console.WriteLine("Sales Report");
     Console.WriteLine("Employee Name : " + employeeName);
     Console.WriteLine("Basic Salary  : " + basicSalary);
+    Console.WriteLine("Net Sales     : " + netSales);
+    Console.WriteLine("Gross Sales   : " + grossSales);
+    Console.WriteLine("Target        : " + monthlyTarget);
+    Console.WriteLine("Achievement   : " + achievementPercentage);
+  
 }
 else
 {
