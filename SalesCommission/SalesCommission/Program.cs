@@ -81,6 +81,14 @@ if (isValid)
     }
     decimal finalCommission = originalCommission - deduction;
 
+    //rule 6
+    decimal performanceBonus = 0m;
+    if(achievementPercentage >= 150 && returnedRate <= 5)
+    {
+        performanceBonus = 2000m;
+    }
+
+    decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
 
     // ========== REPORT ==========
     Console.WriteLine("Sales Report");
@@ -95,6 +103,8 @@ if (isValid)
     Console.WriteLine("Original Commission : " + originalCommission);
     Console.WriteLine("Deduction       : " + (deduction));
     Console.WriteLine("Final Commission  : " + finalCommission);
+    Console.WriteLine("Performance Bonus : " + performanceBonus);
+    Console.WriteLine("Final Compensation : " + finalCompensation);
 }
 else
 {
